@@ -214,7 +214,7 @@ Workflow: `.github/workflows/etl.yml`
 
 
 
-## ✅ 9. Done!
+## ✅ 8. Done!
 
 You’ve successfully:
 - Set up a full ETL pipeline  
