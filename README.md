@@ -212,16 +212,7 @@ Workflow: `.github/workflows/etl.yml`
 
 ---
 
-## 🧾 8. Troubleshooting
 
-| Issue | Cause | Fix |
-|-------|--------|-----|
-| `ModuleNotFoundError: No module named 'src'` | Running from wrong directory | Run from project root |
-| `pyarrow` errors | Missing dependency | `pip install pyarrow` |
-| Empty query results | Sample dataset uses old dates | Remove time filters or shift dates |
-| “Table doesn’t exist” in VS Code | Wrong database connection | Use **SQLite**, not MySQL |
-
----
 
 ## ✅ 9. Done!
 
@@ -232,9 +223,9 @@ You’ve successfully:
 
 
 
-## 👤 Author
+## 👤 This is Me
 
 **Htoo Aung Kha**  
 Data Engineer / Analyst  
 📧 htootristan1006@gmail.com  
-🌐 [LinkedIn](www.linkedin.com/in/htoo-aung-kha-ab1802325/) | [GitHub](github.com/TicketAnalyticsX) | [Website] (ticketanalyticsx.com)
+🌐 [LinkedIn](www.linkedin.com/in/htoo-aung-kha-ab1802325/) | [GitHub](github.com/TicketAnalyticsX) | [Website](ticketanalyticsx.com)
